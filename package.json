@@ -1,0 +1,54 @@
+{
+  "name": "@webexatech/plugin-payments",
+  "displayName": "Payments for public forms",
+  "displayName.zh-CN": "公开表单支付",
+  "description": "Collect payments on NocoBase public forms (v1 and v2) with Razorpay and Stripe; visitors choose how to pay. The server computes the amount, verifies every payment and blocks unpaid submissions.",
+  "description.zh-CN": "在 NocoBase 公开表单（v1 和 v2）上通过 Razorpay 和 Stripe 收款，访客可选择支付方式。金额由服务端计算，每笔付款均经过校验，未付款的提交会被拒绝。",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "Webexa Technologies LLP",
+  "homepage": "https://github.com/webexatech/plugin-payments#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/webexatech/plugin-payments.git"
+  },
+  "bugs": {
+    "url": "https://github.com/webexatech/plugin-payments/issues"
+  },
+  "main": "dist/server/index.js",
+  "files": [
+    "dist",
+    "client.js",
+    "client.d.ts",
+    "client-v2.js",
+    "client-v2.d.ts",
+    "server.js",
+    "server.d.ts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "nocobase": {
+    "supportedVersions": [
+      "2.x"
+    ]
+  },
+  "peerDependencies": {
+    "@nocobase/actions": "2.x",
+    "@nocobase/client": "2.x",
+    "@nocobase/client-v2": "2.x",
+    "@nocobase/database": "2.x",
+    "@nocobase/evaluators": "2.x",
+    "@nocobase/flow-engine": "2.x",
+    "@nocobase/plugin-public-forms": "2.x",
+    "@nocobase/server": "2.x",
+    "@nocobase/test": "2.x",
+    "@nocobase/utils": "2.x"
+  },
+  "keywords": [
+    "Payments",
+    "Public forms",
+    "Razorpay",
+    "Stripe"
+  ]
+}
