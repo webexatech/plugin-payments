@@ -46,6 +46,7 @@
     "@nocobase/utils": "2.x"
   },
   "keywords": [
+    "nocobase",
     "Payments",
     "Public forms",
     "Razorpay",
