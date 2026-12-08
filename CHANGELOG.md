@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0
+
+- Added the `nocobase` keyword to the npm package, so the plugin shows up in npm searches for NocoBase.
+
 ## 0.1.0
 
 First release.
